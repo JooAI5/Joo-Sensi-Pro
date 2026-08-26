@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Joo Sensi Pro</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="header">
+
+<h1>🎯 Joo Sensi Pro</h1>
+
+<p>Pro Sensi Generator</p>
+
+</div>
+
+
+
+<div class="card">
+
+
+<h2>
+Configure Your<br>
+Perfect Sensitivity
+</h2>
+
+
+
+<input id="phone" placeholder="📱 Your Phone Name">
+
+
+
+<select id="ram">
+
+<option>Phone RAM (GB)</option>
+<option>4GB</option>
+<option>6GB</option>
+<option>8GB</option>
+<option>12GB</option>
+
+</select>
+
+
+
+<select id="mode">
+
+<option>Default ⚙️</option>
+<option>BR Sensi</option>
+<option>CS Sensi</option>
+
+</select>
+
+
+
+<select id="gun">
+
+<option>All Gun (Default) 🔫</option>
+<option>Desert Eagle</option>
+<option>Woodpecker</option>
+<option>AC80</option>
+
+</select>
+
+
+
+<h2 class="green">
+Sensitivity Level 🎯
+</h2>
+
+
+
+<div class="level">
+
+<button onclick="setLevel('High')">
+🔥 High
+</button>
+
+
+<button class="active" onclick="setLevel('Medium')">
+⚡ Medium
+</button>
+
+
+<button onclick="setLevel('Low')">
+❄️ Low
+</button>
+
+
+</div>
+
+
+
+<button class="get" onclick="generate()">
+
+GET SENSITIVITY ✨
+
+</button>
+
+
+
+<div id="result"></div>
+
+
+
+</div>
+
+
+
+<script src="js/script.js"></script>
+
+
+</body>
+
+</html>
